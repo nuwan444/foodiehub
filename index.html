@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FoodieHub restaurant website demo with menu, food photos and interactive cart.">
+  <title>FoodieHub | Fresh. Tasty. Delivered.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topbar">FRESH FLAVORS, RIGHT TO YOUR DOOR <span>•</span> FREE DELIVERY OVER Rs. 3,000</div>
+  <header>
+    <a class="logo" href="#"><span>Foodie</span>Hub<span class="mark">.</span></a>
+    <nav id="nav"><a href="#home">Home</a><a href="#menu">Our Menu</a><a href="#story">Our Story</a><a href="#contact">Contact</a></nav>
+    <div class="header-actions"><button id="searchToggle" aria-label="Search">⌕</button><button class="cart" id="cartBtn">🛍 Cart <b id="cartCount">0</b></button><button id="menuToggle" class="menu-toggle">☰</button></div>
+  </header>
+  <div class="search-wrap" id="searchWrap"><input id="searchInput" placeholder="Search delicious food..."><button id="closeSearch">✕</button></div>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <span class="eyebrow">GOOD FOOD. GOOD MOOD.</span>
+        <h1>Made with love.<br><em>Served with joy.</em></h1>
+        <p>Fresh ingredients, bold flavors and your favorite meals made every day. Find your next delicious moment at FoodieHub.</p>
+        <div class="hero-buttons"><a href="#menu" class="btn main-btn">Explore our menu <span>↗</span></a><a href="#story" class="btn outline-btn">Our story</a></div>
+        <div class="hero-note"><span>★★★★★</span> <b>4.9/5</b> <small>Customer favorites</small></div>
+      </div>
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=1200&q=85" alt="Delicious freshly made pizza">
+        <div class="image-shade"></div><div class="image-label"><small>CHEF'S SPECIAL</small><b>Freshly baked pizza</b><span>Made fresh, every single day</span></div>
+        <div class="floating-card"><span>🍕</span><div><b>Fresh & tasty</b><small>Quality you can taste</small></div></div>
+      </div>
+    </section>
+
+    <section class="features">
+      <div><span>🥗</span><section><b>Fresh ingredients</b><small>Carefully selected daily</small></section></div>
+      <div><span>👨‍🍳</span><section><b>Made by our chefs</b><small>Prepared with passion</small></section></div>
+      <div><span>🚴</span><section><b>Fast delivery</b><small>Hot food, happy moments</small></section></div>
+      <div><span>💚</span><section><b>Made with care</b><small>Every order matters</small></section></div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-head"><div><span class="eyebrow">TASTY PICKS FOR YOU</span><h2>Explore our <em>menu</em></h2><p>Find something delicious for every craving.</p></div>
+        <div class="filters"><button class="filter active" data-filter="all">All</button><button class="filter" data-filter="pizza">Pizza</button><button class="filter" data-filter="burger">Burgers</button><button class="filter" data-filter="pasta">Pasta</button><button class="filter" data-filter="dessert">Desserts</button></div>
+      </div>
+      <div class="food-grid" id="foodGrid">
+        <article class="food-card" data-category="pizza" data-name="Classic Margherita Pizza"><div class="food-photo"><span class="badge">POPULAR</span><button class="favorite">♡</button><img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=700&q=80" alt="Classic Margherita pizza"></div><div class="food-info"><small>PIZZA</small><h3>Classic Margherita</h3><p>Fresh mozzarella, basil & tomato sauce</p><div class="food-buy"><b>Rs. 2,450</b><button class="add" data-name="Classic Margherita">＋</button></div></div></article>
+        <article class="food-card" data-category="burger" data-name="Double Cheese Burger"><div class="food-photo"><span class="badge hot">CHEF'S PICK</span><button class="favorite">♡</button><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=700&q=80" alt="Juicy double cheese burger"></div><div class="food-info"><small>BURGER</small><h3>Double Cheese Burger</h3><p>Grilled beef, double cheese & special sauce</p><div class="food-buy"><b>Rs. 1,950</b><button class="add" data-name="Double Cheese Burger">＋</button></div></div></article>
+        <article class="food-card" data-category="pasta" data-name="Creamy Alfredo Pasta"><div class="food-photo"><span class="badge">COMFORT FOOD</span><button class="favorite">♡</button><img src="https://images.unsplash.com/photo-1645112411341-6c4fd023714a?auto=format&fit=crop&w=700&q=80" alt="Creamy Alfredo pasta"></div><div class="food-info"><small>PASTA</small><h3>Creamy Alfredo Pasta</h3><p>Silky cream sauce, parmesan & herbs</p><div class="food-buy"><b>Rs. 1,850</b><button class="add" data-name="Creamy Alfredo Pasta">＋</button></div></div></article>
+        <article class="food-card" data-category="burger" data-name="Crispy Chicken Burger"><div class="food-photo"><span class="badge hot">CRISPY</span><button class="favorite">♡</button><img src="https://images.unsplash.com/photo-1606755962773-d324e0a13086?auto=format&fit=crop&w=700&q=80" alt="Crispy chicken burger"></div><div class="food-info"><small>BURGER</small><h3>Crispy Chicken Burger</h3><p>Crunchy chicken, fresh lettuce & creamy mayo</p><div class="food-buy"><b>Rs. 1,650</b><button class="add" data-name="Crispy Chicken Burger">＋</button></div></div></article>
+        <article class="food-card" data-category="pizza" data-name="Pepperoni Feast Pizza"><div class="food-photo"><span class="badge">FAN FAVORITE</span><button class="favorite">♡</button><img src="https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&w=700&q=80" alt="Pepperoni feast pizza"></div><div class="food-info"><small>PIZZA</small><h3>Pepperoni Feast</h3><p>Loaded pepperoni, mozzarella & rich tomato</p><div class="food-buy"><b>Rs. 2,850</b><button class="add" data-name="Pepperoni Feast">＋</button></div></div></article>
+        <article class="food-card" data-category="dessert" data-name="Chocolate Brownie Sundae"><div class="food-photo"><span class="badge hot">SWEET TREAT</span><button class="favorite">♡</button><img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=700&q=80" alt="Chocolate dessert and ice cream"></div><div class="food-info"><small>DESSERT</small><h3>Chocolate Brownie Sundae</h3><p>Warm brownie, vanilla ice cream & chocolate</p><div class="food-buy"><b>Rs. 1,250</b><button class="add" data-name="Chocolate Brownie Sundae">＋</button></div></div></article>
+      </div>
+      <p class="demo-note">Student project demo — menu items and prices are sample content.</p>
+    </section>
+
+    <section class="story" id="story"><div class="story-image"><img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1000&q=85" alt="Restaurant team preparing food"></div><div class="story-text"><span class="eyebrow">A LITTLE ABOUT US</span><h2>Food brings people <em>together.</em></h2><p>At FoodieHub, we believe every meal can create a happy memory. Our team combines fresh ingredients, thoughtful recipes and a passion for great taste to make food worth sharing.</p><div class="story-points"><div><b>Fresh every day</b><small>Quality ingredients, always</small></div><div><b>Flavor first</b><small>Recipes made to delight</small></div></div><a href="#menu" class="btn main-btn">Find your favorite ↗</a></div></section>
+
+    <section class="promo"><div><span class="eyebrow">A LITTLE EXTRA HAPPINESS</span><h2>Your next meal is<br><em>waiting for you.</em></h2><p>Bring your friends, bring your appetite. Order your favorites today!</p><a class="btn main-btn" href="#menu">Order from the menu ↗</a></div><div class="promo-art">🍔<span>🍟</span>🍕</div></section>
+
+    <section class="contact" id="contact"><span class="eyebrow">SAY HELLO</span><h2>Let's make your day <em>delicious.</em></h2><p>Questions, feedback or a special order? We'd love to hear from you.</p><a class="btn outline-btn" href="mailto:hello@foodiehub.example">hello@foodiehub.example</a></section>
+  </main>
+  <footer><a class="logo" href="#"><span>Foodie</span>Hub<span class="mark">.</span></a><p>Fresh flavors. Happy moments.</p><small>© 2026 FoodieHub Demo Restaurant</small></footer>
+  <div class="toast" id="toast">Added to cart!</div>
+  <script src="script.js"></script>
+</body>
+</html>
